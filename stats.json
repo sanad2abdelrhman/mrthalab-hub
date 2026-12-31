@@ -1,0 +1,87 @@
+{
+ "updated": "2026-12-30T21:51:03+02:00",
+ "platforms": [
+  {
+   "id": "youtube_ar",
+   "icon": "youtube",
+   "name": "يوتيوب — مستر ثعلب",
+   "url": "https://www.youtube.com/channel/UCN6XxhCk3VuTg762yDVoJAA",
+   "followers": 45,
+   "views": 17217,
+   "prev_followers": 44,
+   "prev_views": 17204
+  },
+  {
+   "id": "youtube_en",
+   "icon": "youtube",
+   "name": "يوتيوب — Mr. Fox (إنجليزي)",
+   "url": "https://www.youtube.com/channel/UCMlKJ4JY3S6egoR6ZJ1sXIQ",
+   "followers": 4,
+   "views": 2913,
+   "prev_followers": 4,
+   "prev_views": 2911
+  },
+  {
+   "id": "tiktok",
+   "icon": "tiktok",
+   "name": "تيك توك — مستر ثعلب",
+   "url": "https://www.tiktok.com/@tha3lab_edits",
+   "followers": 0,
+   "views": null,
+   "prev_followers": 0,
+   "prev_views": null
+  },
+  {
+   "id": "instagram",
+   "icon": "instagram",
+   "name": "إنستجرام — مستر ثعلب",
+   "url": "https://www.instagram.com/tha3lab11",
+   "followers": 1,
+   "views": null,
+   "prev_followers": 1,
+   "prev_views": null
+  },
+  {
+   "id": "facebook",
+   "icon": "facebook",
+   "name": "فيس بوك — صفحة مستر ثعلب (إجمالي من إنشاء الصفحة · المشاهدات حتى ٧ ديسمبر)",
+   "url": "https://www.facebook.com/profile.php?id=61597016700612",
+   "followers": 170,
+   "views": 21650,
+   "prev_followers": 170,
+   "prev_views": 21650
+  }
+ ],
+ "videos": [
+  {
+   "title": "وباء الرقص في ستراسبورغ سنة 1518 | مستر ثعلب",
+   "url": "https://www.youtube.com/watch?v=4usv2xfaX94",
+   "thumb": "https://i.ytimg.com/vi/4usv2xfaX94/mqdefault.jpg"
+  },
+  {
+   "title": "نهوض النصل الشمالي | فيلم قصير",
+   "url": "https://www.youtube.com/watch?v=oBX2-YlBfZg",
+   "thumb": "https://i.ytimg.com/vi/oBX2-YlBfZg/mqdefault.jpg"
+  },
+  {
+   "title": "الجزيرة اللي مشيت ورا مستر ثعلب | قصة قصيرة #Shorts",
+   "url": "https://www.youtube.com/watch?v=uhlGLb6VAaQ",
+   "thumb": "https://i.ytimg.com/vi/uhlGLb6VAaQ/mqdefault.jpg"
+  },
+  {
+   "title": "الصخور اللي بتتحرك لوحدها في وادي الموت | لغز ريس تراك بلايا #Shorts",
+   "url": "https://www.youtube.com/watch?v=s31vAAfRujY",
+   "thumb": "https://i.ytimg.com/vi/s31vAAfRujY/mqdefault.jpg"
+  },
+  {
+   "title": "قريدس المسدس: فرقعة واحدة بتطلع ومضة نور وحرارة قريبة من سطح الشمس",
+   "url": "https://www.youtube.com/watch?v=HxTuHlqhGns",
+   "thumb": "https://i.ytimg.com/vi/HxTuHlqhGns/mqdefault.jpg"
+  },
+  {
+   "title": "شلالات الدم في أنتاركتيكا: ميه حمراء بتطلع من الجليد ومش دم",
+   "url": "https://www.youtube.com/watch?v=QE9SHsQk6tQ",
+   "thumb": "https://i.ytimg.com/vi/QE9SHsQk6tQ/mqdefault.jpg"
+  }
+ ]
+}

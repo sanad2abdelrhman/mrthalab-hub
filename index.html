@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مستر ثعلب | كل قنواتنا في مكان واحد</title>
+<meta name="description" content="مستر ثعلب: علوم وتاريخ وغموض. كل القنوات في مكان واحد مع إحصائيات المشاهدات والمتابعين.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0d12; --panel:#14171f; --line:#232834; --ink:#f3f4f8; --muted:#98a0ae;
+    --gold:#e0a83c; --gold-soft:#f2cf8e; --up:#49c07a;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  header{padding:22px 0 0}
+  .brand{display:flex;align-items:center;gap:12px}
+  .mark{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#2a2113,#15171d);border:1px solid #3a2f1c;font-size:22px}
+  .brand b{font-size:18px;font-weight:900;display:block}
+  .brand span{font-size:12.5px;color:var(--muted)}
+
+  .hero{padding:34px 0 10px;text-align:center}
+  .hero h1{font-size:clamp(26px,5vw,40px);margin:0 0 8px;font-weight:900}
+  .hero p{color:var(--muted);margin:0}
+
+  .totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:28px 0 8px}
+  .total{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .total .big{font-size:clamp(24px,4vw,32px);font-weight:900;letter-spacing:-.5px}
+  .total .lbl{color:var(--muted);font-size:13.5px;margin-top:2px}
+  .total .delta{font-size:13px;color:var(--up);margin-top:8px}
+  .total .delta.flat{color:var(--muted)}
+
+  .stamp{text-align:center;color:var(--muted);font-size:12.5px;margin:14px 0 0}
+
+  section{padding:34px 0}
+  h2{font-size:clamp(19px,3vw,24px);margin:0 0 18px;font-weight:900}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+  .card .top{display:flex;align-items:center;gap:10px}
+  .card .ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#0f1218;border:1px solid var(--line);font-size:17px}
+  .card .nm{font-size:14.5px;font-weight:700;line-height:1.4}
+  .card .nums{display:flex;gap:18px;font-size:14px;color:#cfd4de}
+  .card .nums b{color:var(--ink);font-weight:700}
+  .card .grow{font-size:12.5px;color:var(--muted)}
+  .card .go{margin-top:auto;font-size:13.5px;color:var(--gold-soft);font-weight:700}
+
+  .vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+  .vid{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .vid img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#0b0c10}
+  .vid span{display:block;padding:11px 13px;font-size:13.5px;color:#d3d8e1}
+
+  .about{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;color:#c8cdd8;font-size:14.5px}
+
+  footer{border-top:1px solid var(--line);margin-top:20px;padding:22px 0 36px;color:var(--muted);font-size:12.5px;text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap brand">
+    <div class="mark">🦊</div>
+    <div>
+      <b>مستر ثعلب</b>
+      <span>علوم وتاريخ وغموض.. حكاية جديدة كل يوم</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>كل قنواتنا في مكان واحد</h1>
+    <p>تابعنا على المنصة اللي تحبها، والأرقام بتتحدث كل يوم.</p>
+  </div>
+
+  <div class="totals">
+    <div class="total">
+      <div class="big" id="t-views">—</div>
+      <div class="lbl">إجمالي المشاهدات على كل المنصات</div>
+      <div class="delta" id="d-views">—</div>
+    </div>
+    <div class="total">
+      <div class="big" id="t-followers">—</div>
+      <div class="lbl">إجمالي المتابعين والمشتركين</div>
+      <div class="delta" id="d-followers">—</div>
+    </div>
+  </div>
+
+  <div class="stamp" id="stamp">جارٍ تحميل الأرقام…</div>
+
+  <section>
+    <h2>قنواتنا على كل المنصات</h2>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section>
+    <h2>أحدث الفيديوهات</h2>
+    <div class="vids" id="vids"></div>
+  </section>
+
+  <section>
+    <h2>عن القناة</h2>
+    <div class="about">
+      مستر ثعلب قناة بتقدملك علوم وتاريخ وحكايات غامضة بأسلوب بسيط وممتع. فيديو جديد وريلز كل يوم:
+      ظواهر علمية غريبة، قصص من التاريخ، ومغامرات الثعلب البروفيسور.
+      تابعنا على منصتك المفضلة، كل المحتوى بيوصلك فين ما كنت.
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">صُنع بحب لفريق مستر ثعلب 🦊</div>
+</footer>
+
+<script>
+const ICONS = {youtube:"▶️", tiktok:"🎵", instagram:"📸", facebook:"👍"};
+
+function fmt(n){
+  if(n === null || n === undefined) return "—";
+  if(n >= 1000000) return (n/1000000).toFixed(1).replace(/\.0$/,"") + "M";
+  if(n >= 1000) return (n/1000).toFixed(1).replace(/\.0$/,"") + "K";
+  return String(n);
+}
+function pct(now, prev){
+  if(now === null || now === undefined || prev === null || prev === undefined || !prev) return null;
+  return ((now - prev) / prev) * 100;
+}
+function fmtPct(p){
+  if(p === null) return null;
+  const s = (Math.abs(p) < 0.05) ? "0.0" : p.toFixed(1);
+  return (p > 0 ? "+" : "") + s + "%";
+}
+function arDate(iso){
+  const d = new Date(iso);
+  try{
+    const day = new Intl.DateTimeFormat("ar-EG", {day:"numeric"}).format(d);
+    const month = new Intl.DateTimeFormat("ar-EG", {month:"long"}).format(d);
+    const time = new Intl.DateTimeFormat("ar-EG", {hour:"numeric", minute:"2-digit"}).format(d);
+    return `${day} ${month} ${time}`;
+  }catch(e){ return iso; }
+}
+
+fetch("stats.json?t=" + Date.now())
+  .then(r => r.json())
+  .then(data => {
+    const ps = data.platforms || [];
+    let views = 0, prevViews = 0, fol = 0, prevFol = 0;
+    ps.forEach(p => {
+      if(typeof p.views === "number"){ views += p.views; prevViews += (typeof p.prev_views === "number" ? p.prev_views : p.views); }
+      if(typeof p.followers === "number"){ fol += p.followers; prevFol += (typeof p.prev_followers === "number" ? p.prev_followers : p.followers); }
+    });
+
+    document.getElementById("t-views").textContent = fmt(views);
+    document.getElementById("t-followers").textContent = fmt(fol);
+
+    const dv = pct(views, prevViews), df = pct(fol, prevFol);
+    const dvEl = document.getElementById("d-views"), dfEl = document.getElementById("d-followers");
+    dvEl.textContent = (dv === null ? "—" : "نمو المشاهدات النهاردة " + fmtPct(dv));
+    dfEl.textContent = (df === null ? "—" : "نمو المتابعين النهاردة " + fmtPct(df));
+    if(!dv) dvEl.classList.add("flat");
+    if(!df) dfEl.classList.add("flat");
+
+    document.getElementById("stamp").textContent = "آخر تحديث للأرقام: " + arDate(data.updated);
+
+    document.getElementById("cards").innerHTML = ps.map(p => {
+      const pv = pct(p.followers, p.prev_followers), pw = pct(p.views, p.prev_views);
+      const bits = [];
+      if(pv !== null) bits.push("متابعين " + fmtPct(pv));
+      if(pw !== null) bits.push("مشاهدات " + fmtPct(pw));
+      return `<div class="card">
+        <div class="top">
+          <div class="ico">${ICONS[p.icon] || "🔗"}</div>
+          <div class="nm">${p.name}</div>
+        </div>
+        <div class="nums">
+          <div>متابعين: <b>${p.followers}</b></div>
+          <div>مشاهدات: <b>${fmt(p.views)}</b></div>
+        </div>
+        <div class="grow">${bits.length ? bits.join(" · ") : (p.views === null ? "أول يوم.. النمو يظهر من بكرة" : "")}</div>
+        <a class="go" href="${p.url}" target="_blank" rel="noopener">تابعنا ↗</a>
+      </div>`;
+    }).join("");
+
+    const vids = data.videos || [];
+    document.getElementById("vids").innerHTML = vids.map(v =>
+      `<a class="vid" href="${v.url}" target="_blank" rel="noopener">
+        <img src="${v.thumb}" alt="" loading="lazy">
+        <span>${v.title}</span>
+      </a>`).join("");
+  })
+  .catch(() => {
+    document.getElementById("stamp").textContent = "تعذر تحميل الأرقام الآن.";
+  });
+</script>
+</body>
+</html>
